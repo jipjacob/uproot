@@ -1,0 +1,74 @@
+name: Uproot
+options:
+  bundleIdPrefix: io.github.jipjacob
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+packages:
+  UprootCore:
+    path: UprootCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Signed ad hoc, without a developer account, so nothing in the app names its author.
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    # Without it any program could load code into Uproot and use its Full Disk Access.
+    ENABLE_HARDENED_RUNTIME: YES
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    SWIFT_EMIT_LOC_STRINGS: YES
+targetTemplates:
+  App:
+    type: application
+    platform: macOS
+    # A shared scheme per app, so the scheme list is the same for everyone who opens the project.
+    scheme:
+      gatherCoverageData: false
+    sources:
+      - path: Uproot
+        excludes: ["*.plist", "*.entitlements"]
+    dependencies:
+      - package: UprootCore
+    info:
+      properties:
+        CFBundleDisplayName: Uproot
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        NSHumanReadableCopyright: "© 2026 jipjacob"
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleDocumentTypes:
+          # Lets you drop an app on the Dock icon, without becoming the default opener of apps.
+          - CFBundleTypeName: Application
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: None
+            LSItemContentTypes: [com.apple.application-bundle]
+targets:
+  # The app that is released: not sandboxed, hands protected items to Finder, asks for Full Disk Access.
+  Uproot:
+    templates: [App]
+    info:
+      path: Uproot/Info.plist
+      properties:
+        NSAppleEventsUsageDescription: "Uproot asks Finder to move items to the Trash that need an administrator password."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.jipjacob.uproot
+        CODE_SIGN_ENTITLEMENTS: Uproot/Uproot.entitlements
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) DIRECT"
+  # Parked: the sandboxed variant a Mac App Store "lite" edition would need. It cannot move apps that
+  # belong to root or other apps' containers, and needs the user to grant two folders first.
+  Uproot Lite:
+    templates: [App]
+    info:
+      path: Uproot/Info-Lite.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.jipjacob.uproot.lite
+        CODE_SIGN_ENTITLEMENTS: Uproot/UprootLite.entitlements

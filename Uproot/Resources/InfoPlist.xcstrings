@@ -1,0 +1,94 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSAppleEventsUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot bittet den Finder, Objekte in den Papierkorb zu legen, für die ein Administratorpasswort nötig ist."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot asks Finder to move items to the Trash that need an administrator password."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot pide al Finder que traslade a la papelera los ítems que requieren una contraseña de administrador."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot demande au Finder de placer dans la corbeille les éléments qui nécessitent un mot de passe administrateur."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot chiede al Finder di spostare nel Cestino gli elementi che richiedono la password di un amministratore."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理者パスワードが必要な項目をゴミ箱に入れるよう、UprootがFinderに依頼します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot는 관리자 암호가 필요한 항목을 휴지통으로 이동하도록 Finder에 요청합니다."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot vraagt de Finder om onderdelen naar de prullenmand te verplaatsen waarvoor een beheerderswachtwoord nodig is."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot prosi Findera o przeniesienie do Kosza rzeczy, które wymagają hasła administratora."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Uproot pede ao Finder que mova para o Lixo os itens que exigem uma senha de administrador."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot просит Finder переместить в Корзину объекты, для которых нужен пароль администратора."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot, yönetici parolası gerektiren öğeleri Çöp Sepeti’ne taşıması için Finder’dan yardım ister."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot 会请求访达把需要管理员密码的项目移到废纸篓。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uproot 會請求 Finder 把需要管理者密碼的項目丟到垃圾桶。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

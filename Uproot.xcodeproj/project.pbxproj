@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05DED0BA9408278B9704D154 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2294710C73E81694515686C5 /* Assets.xcassets */; };
+		0920E760D496ED71C0CA29D8 /* AppViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51270700F35BDA86C1040F8 /* AppViews.swift */; };
+		0CB1C3ADFA13195E3C07BAF8 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A8E9AE15CCDA739FFF5EEBAB /* AppIcon.icon */; };
+		10496B2AF1A2299F3FE14D90 /* UprootCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6935A98F136877FD67DC4C04 /* UprootCore */; };
+		12D2D4519BC68DDD6825FED4 /* AppViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51270700F35BDA86C1040F8 /* AppViews.swift */; };
+		1FD4B76520BC8554B72E3EF1 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 570FFC1742F8EEE5C1A713DC /* InfoPlist.xcstrings */; };
+		2B13F77EC849ED30CFEE15F4 /* UprootApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5047E1EA3B2028ACACC8DD /* UprootApp.swift */; };
+		4658EB1FC281399BCB09673F /* Access.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7766C9D16EFCA6372767EB31 /* Access.swift */; };
+		4C49FEC81302685FC01BE3B5 /* UprootCore in Frameworks */ = {isa = PBXBuildFile; productRef = 739EBAA22A6E71CC9C879EE2 /* UprootCore */; };
+		4D40F3FFDB7E0A3ADAB2B364 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 739FD946BE0EE5710815F2BF /* Localizable.xcstrings */; };
+		535FA26612AAD46E19417C27 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 570FFC1742F8EEE5C1A713DC /* InfoPlist.xcstrings */; };
+		559B22CD08481B0EF7DF88CE /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8606B31B0DA3820DA0E782D8 /* Components.swift */; };
+		775E113F61BDE76B3E5F49D2 /* OtherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83C8CB971630DA8D5CBD289 /* OtherViews.swift */; };
+		7B36BE076E83D7022E5D98AA /* Access.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7766C9D16EFCA6372767EB31 /* Access.swift */; };
+		80669641BF806EE6998E2A79 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A8E9AE15CCDA739FFF5EEBAB /* AppIcon.icon */; };
+		896ADB6DD9D7E3C19128C519 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7042925D017F37DCDE5F20 /* AppModel.swift */; };
+		92952FC79E21FF148CF3520B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7E4E9EF262D3D76CA0C7D36F /* PrivacyInfo.xcprivacy */; };
+		B67A9C31E61078E2ED1E9FFB /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7042925D017F37DCDE5F20 /* AppModel.swift */; };
+		C0E98E0C185A9EB5B0DE0286 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7E4E9EF262D3D76CA0C7D36F /* PrivacyInfo.xcprivacy */; };
+		C3A2E6FA4272E731D1D64F37 /* OtherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83C8CB971630DA8D5CBD289 /* OtherViews.swift */; };
+		F2B6F0584CEFA8EB72FF738D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 739FD946BE0EE5710815F2BF /* Localizable.xcstrings */; };
+		FC89EE25FCFAB9BEBAD078BF /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8606B31B0DA3820DA0E782D8 /* Components.swift */; };
+		FED9742AA7B8A238A2EA088B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2294710C73E81694515686C5 /* Assets.xcassets */; };
+		FF6DA97DD8D543A113F74001 /* UprootApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5047E1EA3B2028ACACC8DD /* UprootApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2294710C73E81694515686C5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4D090D0B3DBEA9B13307860C /* Uproot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Uproot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		570FFC1742F8EEE5C1A713DC /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		70FE2D9CD375EE1008B13C30 /* UprootCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = UprootCore; path = UprootCore; sourceTree = SOURCE_ROOT; };
+		739FD946BE0EE5710815F2BF /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7766C9D16EFCA6372767EB31 /* Access.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Access.swift; sourceTree = "<group>"; };
+		7E4E9EF262D3D76CA0C7D36F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		8606B31B0DA3820DA0E782D8 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A8E9AE15CCDA739FFF5EEBAB /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		AA5047E1EA3B2028ACACC8DD /* UprootApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UprootApp.swift; sourceTree = "<group>"; };
+		C83C8CB971630DA8D5CBD289 /* OtherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherViews.swift; sourceTree = "<group>"; };
+		CE7042925D017F37DCDE5F20 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D51270700F35BDA86C1040F8 /* AppViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViews.swift; sourceTree = "<group>"; };
+		ED318254C5429EC3BA484639 /* Uproot Lite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Uproot Lite.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B32AB4D597E981778A223AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10496B2AF1A2299F3FE14D90 /* UprootCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		404C9E7D996EFA337ABC9251 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C49FEC81302685FC01BE3B5 /* UprootCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18F0C1647DC43CC7C43A20C2 /* Uproot */ = {
+			isa = PBXGroup;
+			children = (
+				7766C9D16EFCA6372767EB31 /* Access.swift */,
+				CE7042925D017F37DCDE5F20 /* AppModel.swift */,
+				AA5047E1EA3B2028ACACC8DD /* UprootApp.swift */,
+				D1C06824F592BA5A5BFCB51F /* Resources */,
+				8D1BCD6122E0F337C1F9BABC /* Views */,
+			);
+			path = Uproot;
+			sourceTree = "<group>";
+		};
+		43133EC737F012E8CF1DFB29 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				70FE2D9CD375EE1008B13C30 /* UprootCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		4E428DEAA7B2A8FFB4CAADAF = {
+			isa = PBXGroup;
+			children = (
+				43133EC737F012E8CF1DFB29 /* Packages */,
+				18F0C1647DC43CC7C43A20C2 /* Uproot */,
+				840CBCE33DEEACC17325DE85 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		840CBCE33DEEACC17325DE85 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED318254C5429EC3BA484639 /* Uproot Lite.app */,
+				4D090D0B3DBEA9B13307860C /* Uproot.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8D1BCD6122E0F337C1F9BABC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D51270700F35BDA86C1040F8 /* AppViews.swift */,
+				8606B31B0DA3820DA0E782D8 /* Components.swift */,
+				C83C8CB971630DA8D5CBD289 /* OtherViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D1C06824F592BA5A5BFCB51F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A8E9AE15CCDA739FFF5EEBAB /* AppIcon.icon */,
+				2294710C73E81694515686C5 /* Assets.xcassets */,
+				570FFC1742F8EEE5C1A713DC /* InfoPlist.xcstrings */,
+				739FD946BE0EE5710815F2BF /* Localizable.xcstrings */,
+				7E4E9EF262D3D76CA0C7D36F /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0B3E9AAD9C6B77D0D41D6739 /* Uproot Lite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 979E31E5D6CB9E9F8E69613C /* Build configuration list for PBXNativeTarget "Uproot Lite" */;
+			buildPhases = (
+				EC057DEABC12E96E6987B9D6 /* Sources */,
+				3F624E247FCD649F2E0DF630 /* Resources */,
+				2B32AB4D597E981778A223AE /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Uproot Lite";
+			packageProductDependencies = (
+				6935A98F136877FD67DC4C04 /* UprootCore */,
+			);
+			productName = "Uproot Lite";
+			productReference = ED318254C5429EC3BA484639 /* Uproot Lite.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A82A17B1798D21D0B3A0C51D /* Uproot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9974E82A4D722797AFB3088 /* Build configuration list for PBXNativeTarget "Uproot" */;
+			buildPhases = (
+				BF6E0C4A97963CB5E5911587 /* Sources */,
+				D8DAC77BDA4801A10CBF5317 /* Resources */,
+				404C9E7D996EFA337ABC9251 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Uproot;
+			packageProductDependencies = (
+				739EBAA22A6E71CC9C879EE2 /* UprootCore */,
+			);
+			productName = Uproot;
+			productReference = 4D090D0B3DBEA9B13307860C /* Uproot.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E17C7BA2548F5CAB4FC6030 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0B3E9AAD9C6B77D0D41D6739 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					A82A17B1798D21D0B3A0C51D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 88180C404874B748BD2C11E5 /* Build configuration list for PBXProject "Uproot" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				nl,
+				pl,
+				"pt-BR",
+				ru,
+				tr,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 4E428DEAA7B2A8FFB4CAADAF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				481E99380CB430311C94449C /* XCLocalSwiftPackageReference "UprootCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 840CBCE33DEEACC17325DE85 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A82A17B1798D21D0B3A0C51D /* Uproot */,
+				0B3E9AAD9C6B77D0D41D6739 /* Uproot Lite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3F624E247FCD649F2E0DF630 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80669641BF806EE6998E2A79 /* AppIcon.icon in Resources */,
+				FED9742AA7B8A238A2EA088B /* Assets.xcassets in Resources */,
+				1FD4B76520BC8554B72E3EF1 /* InfoPlist.xcstrings in Resources */,
+				F2B6F0584CEFA8EB72FF738D /* Localizable.xcstrings in Resources */,
+				92952FC79E21FF148CF3520B /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8DAC77BDA4801A10CBF5317 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CB1C3ADFA13195E3C07BAF8 /* AppIcon.icon in Resources */,
+				05DED0BA9408278B9704D154 /* Assets.xcassets in Resources */,
+				535FA26612AAD46E19417C27 /* InfoPlist.xcstrings in Resources */,
+				4D40F3FFDB7E0A3ADAB2B364 /* Localizable.xcstrings in Resources */,
+				C0E98E0C185A9EB5B0DE0286 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BF6E0C4A97963CB5E5911587 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4658EB1FC281399BCB09673F /* Access.swift in Sources */,
+				B67A9C31E61078E2ED1E9FFB /* AppModel.swift in Sources */,
+				0920E760D496ED71C0CA29D8 /* AppViews.swift in Sources */,
+				559B22CD08481B0EF7DF88CE /* Components.swift in Sources */,
+				775E113F61BDE76B3E5F49D2 /* OtherViews.swift in Sources */,
+				FF6DA97DD8D543A113F74001 /* UprootApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC057DEABC12E96E6987B9D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B36BE076E83D7022E5D98AA /* Access.swift in Sources */,
+				896ADB6DD9D7E3C19128C519 /* AppModel.swift in Sources */,
+				12D2D4519BC68DDD6825FED4 /* AppViews.swift in Sources */,
+				FC89EE25FCFAB9BEBAD078BF /* Components.swift in Sources */,
+				C3A2E6FA4272E731D1D64F37 /* OtherViews.swift in Sources */,
+				2B13F77EC849ED30CFEE15F4 /* UprootApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		370ED551BA83243C0D414F7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Uproot/Uproot.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Uproot/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.uproot;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DIRECT";
+			};
+			name = Release;
+		};
+		5607831C269925FC5E676860 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Uproot/Uproot.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Uproot/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.uproot;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DIRECT";
+			};
+			name = Debug;
+		};
+		945274B4A734F58579EBA855 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Uproot/UprootLite.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Uproot/Info-Lite.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.uproot.lite;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C233AE139EA9632B1A952F45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		CD0F5F144042F1D00A2C5AB9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Uproot/UprootLite.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Uproot/Info-Lite.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.uproot.lite;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DC6B76B2D1916E1FE65B646D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88180C404874B748BD2C11E5 /* Build configuration list for PBXProject "Uproot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC6B76B2D1916E1FE65B646D /* Debug */,
+				C233AE139EA9632B1A952F45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		979E31E5D6CB9E9F8E69613C /* Build configuration list for PBXNativeTarget "Uproot Lite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				945274B4A734F58579EBA855 /* Debug */,
+				CD0F5F144042F1D00A2C5AB9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D9974E82A4D722797AFB3088 /* Build configuration list for PBXNativeTarget "Uproot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5607831C269925FC5E676860 /* Debug */,
+				370ED551BA83243C0D414F7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		481E99380CB430311C94449C /* XCLocalSwiftPackageReference "UprootCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = UprootCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6935A98F136877FD67DC4C04 /* UprootCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UprootCore;
+		};
+		739EBAA22A6E71CC9C879EE2 /* UprootCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UprootCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7E17C7BA2548F5CAB4FC6030 /* Project object */;
+}
