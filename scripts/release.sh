@@ -14,10 +14,14 @@ fi
 
 xcodebuild -project Uproot.xcodeproj -scheme Uproot -configuration Release \
   -derivedDataPath build ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO \
-  MARKETING_VERSION="$version" clean build | grep -E "error:|BUILD" || true
+  MARKETING_VERSION="$version" DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES \
+  clean build | grep -E "error:|BUILD" || true
 
 app=build/Build/Products/Release/Uproot.app
 [ -d "$app" ] || { echo "Build failed: $app is missing" >&2; exit 1; }
+
+# Debug info names the folders the app was built in, and so the builder's user name.
+if LC_ALL=C grep -a -q -F "$HOME" "$app/Contents/MacOS/Uproot"; then echo "The app still contains $HOME" >&2; exit 1; fi
 
 # Apple silicon needs a signature; without a Developer ID that is an ad hoc one.
 # --options runtime keeps the hardened runtime, so no other program can load code into Uproot.
