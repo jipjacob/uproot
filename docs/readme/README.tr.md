@@ -56,7 +56,7 @@ Ayrıntılı aramanın eklediği her şey **Ayrıntılı Arama** olarak işaretl
 
 **Kalıntılar**, artık Mac’inizde olmayan uygulamaların dosyalarını arar. Burada sizin için hiçbir şey seçilmez. Her kayıt, dosyalarının en son ne zaman değiştiğini gösterir: yakın bir tarih, bir şeyin bunları hâlâ kullandığı anlamına gelir. Başka bir uygulaması hâlâ yüklü olan bir geliştiricinin kayıtları ayrı listelenir; çünkü o uygulama bunları hâlâ kullanıyor olabilir.
 
-**Geçmiş**, bir şey kaldırdığınızda görünür. Çöp Sepeti’ne giden öğeleri listeler ve siz Çöp Sepeti’ni boşaltana kadar tek tıklamayla yerine koyar. Yönetici parolası gerektiren öğeleri Finder taşımıştır; bunları Çöp Sepeti’nin içinden Finder’ın **Yerine Koy** komutuyla yerine koyun. Geçmiş, hangilerinin bunlar olduğunu işaretler.
+**Geçmiş**, Çöp Sepeti’ne giden öğeleri listeler ve siz Çöp Sepeti’ni boşaltana kadar tek tıklamayla yerine koyar. Yönetici parolası gerektiren öğeleri Finder taşımıştır; bunları Çöp Sepeti’nin içinden Finder’ın **Yerine Koy** komutuyla yerine koyun. Geçmiş, hangilerinin bunlar olduğunu işaretler.
 
 Bir uygulama ilk kez yönetici parolası gerektirdiğinde macOS, Uproot’un Finder’ı denetleyip denetleyemeyeceğini sorar. Uproot bu öğeleri taşımak için Finder’ı kullanır ve Finder parolanızı ister.
 

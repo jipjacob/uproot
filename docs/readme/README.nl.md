@@ -56,7 +56,7 @@ Alles wat grondig zoeken toevoegt, is gemarkeerd met **Grondig zoeken** en niet 
 
 **Restanten** zoekt naar bestanden van apps die niet meer op je Mac staan. Hier is niets voor je aangevinkt. Bij elk onderdeel staat wanneer de bestanden voor het laatst zijn gewijzigd: een recente datum betekent dat iets ze nog gebruikt. Onderdelen van een ontwikkelaar die nog een andere app geïnstalleerd heeft, staan apart, omdat die app ze mogelijk nog gebruikt.
 
-**Geschiedenis** verschijnt zodra je iets hebt verwijderd. Hier staat wat naar de prullenmand is gegaan, en met één klik zet je het terug, tot je de prullenmand leegmaakt. Onderdelen waarvoor een beheerderswachtwoord nodig was, zijn door de Finder verplaatst; zet die terug in de prullenmand zelf met **Zet terug** van de Finder. De geschiedenis geeft aan welke dat zijn.
+In **Geschiedenis** staat wat naar de prullenmand is gegaan, en met één klik zet je het terug, tot je de prullenmand leegmaakt. Onderdelen waarvoor een beheerderswachtwoord nodig was, zijn door de Finder verplaatst; zet die terug in de prullenmand zelf met **Zet terug** van de Finder. De geschiedenis geeft aan welke dat zijn.
 
 De eerste keer dat een app een beheerderswachtwoord nodig heeft, vraagt macOS of Uproot de Finder mag bedienen. Uproot gebruikt de Finder om die onderdelen te verplaatsen, en de Finder vraagt om je wachtwoord.
 

@@ -56,7 +56,7 @@ Wszystko, co dodaje dokładne wyszukiwanie, jest oznaczone jako **Dokładne wysz
 
 **Pozostałości** szukają plików aplikacji, których nie ma już na Twoim Macu. Nic nie jest tu zaznaczone z góry. Każdy wpis pokazuje, kiedy jego pliki ostatnio się zmieniły: niedawna data oznacza, że coś nadal z nich korzysta. Wpisy dewelopera, który ma nadal zainstalowaną inną aplikację, są wymienione osobno, ponieważ ta aplikacja może ich jeszcze używać.
 
-**Historia** pojawia się po usunięciu czegokolwiek. Wymienia to, co trafiło do Kosza, i jednym kliknięciem to przywraca, dopóki nie opróżnisz Kosza. Rzeczy, które wymagały hasła administratora, przeniósł Finder; przywróć je w samym Koszu za pomocą polecenia Findera **Przywróć z Kosza**. Historia oznacza, które to rzeczy.
+**Historia** wymienia to, co trafiło do Kosza, i jednym kliknięciem to przywraca, dopóki nie opróżnisz Kosza. Rzeczy, które wymagały hasła administratora, przeniósł Finder; przywróć je w samym Koszu za pomocą polecenia Findera **Przywróć z Kosza**. Historia oznacza, które to rzeczy.
 
 Gdy aplikacja po raz pierwszy wymaga hasła administratora, macOS pyta, czy Uproot może sterować Finderem. Uproot używa Findera do przeniesienia tych rzeczy, a Finder prosi o Twoje hasło.
 

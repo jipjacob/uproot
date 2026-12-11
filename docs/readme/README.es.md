@@ -56,7 +56,7 @@ Todo lo que añade una búsqueda exhaustiva está marcado como **Búsqueda exhau
 
 **Restos** busca archivos de apps que ya no están en tu Mac. Aquí no se selecciona nada por ti. Cada entrada muestra cuándo cambiaron por última vez sus archivos: una fecha reciente significa que algo los sigue usando. Las entradas de un desarrollador que aún tiene otra app instalada aparecen por separado, porque esa app puede seguir usándolas.
 
-**Historial** aparece cuando has eliminado algo. Enumera lo que fue a la papelera y lo saca de nuevo con un clic, hasta que vacíes la papelera. Los ítems que necesitaron una contraseña de administrador los movió el Finder; sácalos desde la propia papelera con **Sacar de la papelera** del Finder. El historial indica cuáles son.
+**Historial** enumera lo que fue a la papelera y lo saca de nuevo con un clic, hasta que vacíes la papelera. Los ítems que necesitaron una contraseña de administrador los movió el Finder; sácalos desde la propia papelera con **Sacar de la papelera** del Finder. El historial indica cuáles son.
 
 La primera vez que una app necesita una contraseña de administrador, macOS pregunta si Uproot puede controlar el Finder. Uproot usa el Finder para mover esos ítems, y el Finder te pide la contraseña.
 

@@ -56,7 +56,7 @@ Tutto ciò che una ricerca approfondita aggiunge è contrassegnato come **Ricerc
 
 **Residui** cerca i file delle app che non sono più sul tuo Mac. Qui nulla è spuntato per te. Ogni voce mostra quando i suoi file sono stati modificati l'ultima volta: una data recente significa che qualcosa li usa ancora. Le voci di uno sviluppatore che ha ancora un'altra app installata sono elencate a parte, perché quell'app potrebbe ancora usarle.
 
-**Cronologia** compare dopo che hai rimosso qualcosa. Elenca ciò che è finito nel Cestino e lo ripristina con un clic, finché non svuoti il Cestino. Gli elementi che richiedevano la password di un amministratore sono stati spostati dal Finder; ripristinali direttamente dal Cestino con il comando **Ripristina** del Finder. La cronologia indica quali sono.
+**Cronologia** elenca ciò che è finito nel Cestino e lo ripristina con un clic, finché non svuoti il Cestino. Gli elementi che richiedevano la password di un amministratore sono stati spostati dal Finder; ripristinali direttamente dal Cestino con il comando **Ripristina** del Finder. La cronologia indica quali sono.
 
 La prima volta che un'app richiede la password di un amministratore, macOS chiede se Uproot può controllare il Finder. Uproot usa il Finder per spostare quegli elementi, e il Finder chiede la tua password.
 

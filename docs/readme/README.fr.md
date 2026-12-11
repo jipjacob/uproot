@@ -56,7 +56,7 @@ Tout ce qu’ajoute une recherche approfondie est marqué **Recherche approfondi
 
 **Restes** cherche les fichiers d’apps qui ne sont plus sur votre Mac. Rien n’y est coché pour vous. Chaque entrée indique quand ses fichiers ont été modifiés pour la dernière fois : une date récente signifie que quelque chose les utilise encore. Les entrées d’un développeur dont une autre app est toujours installée sont listées séparément, car cette app peut encore les utiliser.
 
-**Historique** apparaît dès que vous avez retiré quelque chose. Il liste ce qui est allé dans la corbeille et le remet en un clic, tant que vous n’avez pas vidé la corbeille. Les éléments qui ont nécessité un mot de passe administrateur ont été déplacés par le Finder ; remettez-les depuis la corbeille elle-même avec la commande **Remettre** du Finder. L’historique indique lesquels c’est.
+**Historique** liste ce qui est allé dans la corbeille et le remet en un clic, tant que vous n’avez pas vidé la corbeille. Les éléments qui ont nécessité un mot de passe administrateur ont été déplacés par le Finder ; remettez-les depuis la corbeille elle-même avec la commande **Remettre** du Finder. L’historique indique lesquels c’est.
 
 La première fois qu’une app nécessite un mot de passe administrateur, macOS demande si Uproot peut contrôler le Finder. Uproot utilise le Finder pour déplacer ces éléments, et le Finder demande votre mot de passe.
 

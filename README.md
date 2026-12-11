@@ -56,7 +56,7 @@ Everything a thorough search adds is marked **Thorough Search** and is not ticke
 
 **Leftovers** looks for files of apps that are no longer on your Mac. Nothing is ticked for you here. Each entry shows when its files last changed: a recent date means something still uses them. Entries from a developer who still has another app installed are listed separately, because that app may still use them.
 
-**History** appears once you have removed something. It lists what went to the Trash and puts it back with one click, until you empty the Trash. Items that needed an administrator password were moved by Finder; put those back in the Trash itself with Finder's **Put Back**. History marks which ones they are.
+**History** lists what went to the Trash and puts it back with one click, until you empty the Trash. Items that needed an administrator password were moved by Finder; put those back in the Trash itself with Finder's **Put Back**. History marks which ones they are.
 
 The first time an app needs an administrator password, macOS asks whether Uproot may control Finder. Uproot uses Finder to move those items, and Finder asks for your password.
 

@@ -56,7 +56,7 @@ Tudo o que uma busca minuciosa adiciona é marcado como **Busca Minuciosa** e n�
 
 **Remanescentes** procura arquivos de aplicativos que não estão mais no seu Mac. Aqui nada é selecionado para você. Cada entrada mostra quando seus arquivos foram alterados pela última vez: uma data recente significa que algo ainda os usa. Entradas de um desenvolvedor que ainda tem outro aplicativo instalado são listadas separadamente, porque esse aplicativo ainda pode usá-las.
 
-**Histórico** aparece depois que você remove algo. Ele lista o que foi para o Lixo e coloca de volta com um clique, até você esvaziar o Lixo. Os itens que precisaram de uma senha de administrador foram movidos pelo Finder; coloque-os de volta pelo próprio Lixo com **Colocar de Volta** do Finder. O Histórico marca quais são.
+**Histórico** lista o que foi para o Lixo e coloca de volta com um clique, até você esvaziar o Lixo. Os itens que precisaram de uma senha de administrador foram movidos pelo Finder; coloque-os de volta pelo próprio Lixo com **Colocar de Volta** do Finder. O Histórico marca quais são.
 
 Na primeira vez que um aplicativo precisa de uma senha de administrador, o macOS pergunta se o Uproot pode controlar o Finder. O Uproot usa o Finder para mover esses itens, e o Finder pede sua senha.
 

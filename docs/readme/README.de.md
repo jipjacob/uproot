@@ -56,7 +56,7 @@ Alles, was eine gründliche Suche hinzufügt, ist mit **Gründliche Suche** mark
 
 **Überreste** sucht nach Dateien von Apps, die nicht mehr auf deinem Mac sind. Hier ist nichts für dich angehakt. Jeder Eintrag zeigt, wann seine Dateien zuletzt geändert wurden: Ein aktuelles Datum bedeutet, dass etwas sie noch verwendet. Einträge eines Entwicklers, von dem noch eine andere App installiert ist, werden getrennt aufgelistet, weil diese App sie möglicherweise noch nutzt.
 
-**Verlauf** erscheint, sobald du etwas entfernt hast. Er listet auf, was in den Papierkorb gelegt wurde, und legt es mit einem Klick zurück, bis du den Papierkorb entleerst. Objekte, für die ein Administratorpasswort nötig war, hat der Finder bewegt; lege diese im Papierkorb selbst mit der Funktion **Zurücklegen** des Finders zurück. Der Verlauf kennzeichnet, um welche es sich handelt.
+**Verlauf** listet auf, was in den Papierkorb gelegt wurde, und legt es mit einem Klick zurück, bis du den Papierkorb entleerst. Objekte, für die ein Administratorpasswort nötig war, hat der Finder bewegt; lege diese im Papierkorb selbst mit der Funktion **Zurücklegen** des Finders zurück. Der Verlauf kennzeichnet, um welche es sich handelt.
 
 Wenn eine App zum ersten Mal ein Administratorpasswort braucht, fragt macOS, ob Uproot den Finder steuern darf. Uproot nutzt den Finder, um diese Objekte zu bewegen, und der Finder fragt nach deinem Passwort.
 
